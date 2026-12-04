@@ -1,40 +1,69 @@
 <!doctype html>
-<html lang="de">
+<html lang=de>
 <head>
     <meta charset="UTF-8">
     <meta name="viewport"
           content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title>Kontakt</title>
     <link rel="stylesheet" href="css/style.css">
+    <title>Mein Projekt</title>
 </head>
 <body>
-    <nav class="hauptnavigation">
-        <ul class="nav-links">
-            <li><a href="IM1_Ski/index.html" aria-current="page">Startseite</a></li>
-            <li><a href="ueber-mich-impressum.html">Über mich & Impressum </a></li>
-            <li><a href="kontakt.html">Kontakt</a></li>
-        </ul>
-    </nav>
+<header>
+    <div class="headercontent">
+        <nav class="hauptnavigation">
+            <img src="images/logo-blizzard.png" alt="Logo">
+            <ul class="nav-links">
+                <li><a href="index.html" aria-current="page">Home</a></li>
+                <li><a href="ueber-mich-impressum.html">About</a></li>
+                <li><a href="kontakt.html">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
 
-    <form action="#" method="POST">
-        <div>
-            <label for="name">Ihr Name</label>
-            <input type="text" id="name" name="name" required autocomplete="name">
+<main>
+
+    <div class="intro">
+        <main class="startbox">
+            <h2>Contact me</h2>
+            <br>
+            <p>Hier findest du die Möglichkeit, mich zu erreichen. Falls du Fragen zu meiner Website, meinen Skiern oder zum Skifahren hast, kannst du mir gerne schreiben. Willst du etwas über mich wissen? Schreib mir gerne eine kurze Nachricht.
+                Ich freue mich über Feedback und neue Ideen!
+            </p>
+        </main>
+    </div>
+    <div class="contact-form">
+        <form action="formular-sent.html" class="contactform" method="get">
+            <label for="vorname">Vorname:</label>
+            <input type="text" id="vorname" name="vorname" placeholder="Kailani" required />
+
+            <label for="nachname">Nachname:</label>
+            <input type="text" id="nachname" name="nachname" placeholder="Glauser" required />
+
+            <label for="email">E-Mail:</label>
+            <input type="email" id="email" name="email" placeholder="kailani@glauser.info" required />
+
+            <label for="nachricht">Nachricht:</label>
+            <textarea id="nachricht" name="nachricht" rows="10" placeholder="Liebe Kailani..." required></textarea>
+            <div class="contactform_button">
+                <button type="submit" class="button">Submit</button>
+            </div>
+        </form>
+    </div>
+</main>
+<footer>
+    <div class="footer-content">
+        <div class="footer_left">
+            <p>
+                © 2026 | Kailani Glauser
+            </p>
         </div>
-
-        <div>
-            <label for="email">Ihre E-Mail-Adresse</label>
-            <input type="email" id="email" name="email" required autocomplete="email">
+        <div class="footer_right">
+            <button class="theme-switch"> Darkmode</button>
         </div>
-
-        <div>
-            <label for="nachricht">Ihre Nachricht</label>
-            <textarea id="nachricht.name" id="nachricht" name="nachricht" rows="4" required></textarea>
-        </div>
-
-        <button type="absenden">Nachricht absenden</button>
-    </form>
+    </div>
+</footer>
 
 </body>
 </html>

@@ -1,7 +1,7 @@
 :root {
-    --global-max-width: 1800px;
+    --global-max-width: 1000px;
     --primary-color: #D1D1D1;
-    --secondary-color: #F3691B;
+    --secondary-color: #f3691b;
     --secondary-color-dark: #C84B05;
     --text-color-light: #D1D1D1;
     --text-color-dark: #6D6F6E;
@@ -52,7 +52,7 @@ header {
 }
 
 .headercontent {
-    max-width: var(--global-max-width);
+    max-width: 1000px;
     margin: 0 auto;
 }
 
@@ -106,7 +106,7 @@ p {
 
 .skischwanz {
     position: absolute;
-    top: 100px;
+    top: -300px;
     left: 100px;
     opacity: 0;
     transition: opacity, 0.3s;
@@ -214,7 +214,7 @@ p {
 .bild_ski {
     width: 300px;
     margin: 0 auto;
-    margin-bottom: 800px;
+    margin-bottom: 50px;
 
 }
 
@@ -279,8 +279,7 @@ p {
     .footer-content {
         max-width: var(--global-max-width);
         display: flex;
-        align-content: center;
-        justify-content: space-between;
+        align-items: center;
     }
 
     .theme-switch {
@@ -295,7 +294,75 @@ p {
 
 
 /* Kontaktformular Seite */
-.kontaktformular {
+.contact-form {
+    margin: 3rem auto;
+    max-width: 50rem;
+}
+
+label[for="vorname"] {
+    color: var(--text-color-dark);
+    font-family: ZenKaku_Medium;
+}
+
+label[for="nachname"] {
+    color: var(--text-color-dark);
+    font-family: ZenKaku_Medium;
+}
+
+label[for="email"] {
+    color: var(--text-color-dark);
+    font-family: ZenKaku_Medium;
+}
+
+label[for="nachricht"] {
+    color: var(--text-color-dark);
+    font-family: ZenKaku_Medium;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="nachricht"],
+textarea {
+    width: 100%;
+    padding: 0.6rem 0.8rem;
+    border: 1px solid #ccc;
+    border-radius: 13px;
+    background-color: var(--text-color-dark);
+}
+
+input::placeholder {
+    color: var(--text-color-light);
+    font-family: ZenKaku_Light;
+    opacity: 1; /* wichtig für Firefox, da dort standardmäßig eine geringere Deckkraft gilt */
+}
+
+textarea::placeholder {
+    color: var(--text-color-light);
+    font-family: ZenKaku_Light;
+    opacity: 1; /* wichtig für Firefox, da dort standardmäßig eine geringere Deckkraft gilt */
+}
+
+button {
+    color: var(--text-color-light);
+    font-family: ZenKaku_Medium;
+    background-color: var(--secondary-color);
+    width: 100%;
+    padding: 0.6rem 0.8rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    margin: 0 auto;
+}
+
+.contactform_button {
+    width: 50rem;
+    margin: 1rem auto;
+    display: flex;
+    justify-content: center;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
 
 }
 
