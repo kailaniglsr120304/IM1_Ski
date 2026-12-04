@@ -1,73 +1,246 @@
-body {
-    background: #8DA6FF;
+:root {
+    --global-max-width: 1800px;
+    --primary-color: #D1D1D1;
+    --secondary-color: #F3691B;
+    --secondary-color-dark: #C84B05;
+    --text-color-light: #D1D1D1;
+    --text-color-dark: #6D6F6E;
 }
+
+@font-face {
+    font-family: "ZenKaku_Black";
+    src: url("../fonts/ZenKakuGothicNew-Black.woff2") format("woff2");
+}
+
+@font-face {
+    font-family: "ZenKaku_Bold";
+    src: url("../fonts/ZenKakuGothicNew-Bold.woff2") format("woff2");
+}
+
+@font-face {
+    font-family: "ZenKaku_Light";
+    src: url("../fonts/ZenKakuGothicNew-Light.woff2") format("woff2");
+}
+
+@font-face {
+    font-family: "ZenKaku_Medium";
+    src: url("../fonts/ZenKakuGothicNew-Medium.woff2") format("woff2");
+}
+
+@font-face {
+    font-family: "Zendots";
+    src: url("../fonts/ZenDots-Regular.woff2") format("woff2");
+}
+
+*  {
+    margin: 0;
+    padding: 0;
+}
+
+
+body {
+    background: #ffffff;
+}
+
+
+header {
+    background-color: var(--text-color-dark);
+
+    img {
+        height: 50px;
+    }
+}
+
+.headercontent {
+    max-width: var(--global-max-width);
+    margin: 0 auto;
+}
+
 
 /* Folgend werden die Schriften definiert.*/
 
-#haupttitel {
-    font-family: "Avenir Black";
-    color: #f39c12;
-    text-align: center;
-
-}
-
-
 h2 {
-    font-family: "Avenir Black";
+    font-family: "Zendots";
+    color: #f39c12;
+    font-size: 1rem;
 }
 
 p {
     font-family: "Avenir";
 }
 
-/* Schriften done*/
-
-/* Folgend wird das Bild auf der Hauptseite definiert.*/
-.index-picture {
-    display: block;
-    margin-left: auto;
-    margin-right: auto;
-    max-width: 30%; /* Verhindert Überlaufen auf kleinen Bildschirmen */
-    height: 30%;
-}
-
-/* Bild Hauptseite done*/
-
-
-
 /* Folgend werden die Boxen definiert.*/
 
-.box {
-    padding: 2rem;
-    max-width: 400px;
-    text-align: center;
-    background: #ffffff;
-    border-radius: 2rem;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+.box_beschreibung {
+        padding: 2rem;
+        max-width: 800px;
+        min-width: 300px;
+        text-align: left;
+        background: #d5d5d5;
+        border-radius: 2rem;
+        position: absolute;
     }
 
-.allboxes {
-    display: flex; /* Macht die Kinder nebeneinander */
-    gap: 2rem; /* Erzeugt einen gleichmäßigen Abstand zwischen den Boxen */
+.box_nummer {
+    position: relative;
+}
+
+.bindung {
+    position: absolute;
+    bottom: 30px;
+    left: 100px;
+    opacity: 0;
+    transition: opacity, 0.3s;
+}
+
+
+.skischaufel {
+    position: absolute;
+    top: 100px;
+    right: 100px;
+    opacity: 0;
+    transition: opacity, 0.3s;
+}
+
+
+
+.skischwanz {
+    position: absolute;
+    top: 100px;
+    left: 100px;
+    opacity: 0;
+    transition: opacity, 0.3s;
+}
+
+.sidecut {
+    position: absolute;
+    top: 700px;
+    right: 100px;
+    opacity: 0;
+    transition: opacity, 0.3s;
+}
+
+.intro {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+}
+
+.startbox {
+    padding: 2rem;
+    max-width: 50rem;
+    text-align: left;
+    background: #d5d5d5;
+    border-radius: 2rem;
+
+
+    h2 {
+        font-family: "Zen Dots";
+        color: #f39c12;
+        font-size: 2rem;
+    }
 
 }
 
-/*Boxen done*/
+
+.ski_beschreibung {
+    display: flex; /* Macht die Boxen nebeneinander */
+    flex-direction: row;
+    align-items: center;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.nummer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f39c12;
+    color: white;
+    width: 30px;
+    height: 30px;
+    border: 5px solid #C84B05;
+    border-radius: 999px;
+    font-family: Zendots;
+    position: relative;
+}
+
+.nummer1 {
+    margin-bottom: 1000px;
+}
+
+.nummer3 {
+    margin-top: 600px;
+}
+
+.nummer2 {
+    margin-top: 500px;
+}
+
+.nummer4 {
+    margin-top: 400px;
+}
+
+/* Hover Effekt für die Nummern in Kombi mit Boxen */
+.nummer1:hover + .hoverboxskischaufel{
+    opacity: 1;
+}
+
+.nummer2:hover + .hoverboxbindung{
+    opacity: 1;
+}
+
+.nummer3:hover + .hoverboxsidecut{
+    opacity: 1;
+}
+
+.nummer4:hover + .hoverboxskischwanz{
+    opacity: 1;
+}
+
+.nummer_links {
+    width: 250px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.nummer_rechts {
+    width: 250px;
+    margin: 0 auto;
+}
+
+.bild_ski {
+    width: 300px;
+    margin: 0 auto;
+    margin-bottom: 800px;
+
+}
 
 /*Folgend wird die Navigation definiert.*/
 
     /* Grundlegendes Reset für die Liste */
     .hauptnavigation ul.nav-links {
-        align-items:
+        display: flex;            /* Definiert Flex */
+        align-items: center;
         list-style: none;         /* Entfernt Aufzählungspunkte */
         margin: 0;                /* Setzt Standard-Abstände zurück */
         padding: 0;               /* Setzt Standard-Padding zurück */
         display: flex;            /* Ordnet Listenelemente horizontal an */
         gap: 1rem;                /* Erzeugt Abstand zwischen den Links */
         align-items: center;      /* Zentriert die Elemente vertikal */
-        background-color: cadetblue;   /* Beispiel-Hintergrundfarbe */
         padding: 1rem 2rem;       /*Innenabstand der Navbar*/
-        justify-content: flex-end;
+        justify-content: flex-end;/* Schiebt Nav nach rechts */
+    }
+
+
+
+    .hauptnavigation {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        min-height: 5rem;
     }
 
     /* Styling der Links (Anker-Tags) */
@@ -75,8 +248,8 @@ p {
         color: #ffffff;           /* Schriftfarbe */
         padding: 0.8rem;
         text-decoration: none;    /* Entfernt Standard-Unterstreichung */
-        font-family: sans-serif;
-        font-weight: 500;
+        font-family: ZenKaku_Bold;
+        font-size: 1.5rem;
         transition: color 0.25s ease; /* Sanfter Farbwechsel */
     }
 
@@ -84,16 +257,41 @@ p {
         list-style: none;
     }
 
+    li {
+        font-family: "Zendots";
+    }
+
     /* Hover- und Fokus-Effekte für Interaktivität */
     .hauptnavigation a:hover,
     .hauptnavigation a:focus-visible {
-        background-color: #2c3e50;
-        padding: 0.8rem;
-        border-radius: 0.3rem;
-        color: #00bcd4;           /* Wechselt die Farbe beim Hover/Fokus */
+          color: var(--secondary-color);           /* Wechselt die Farbe beim Hover/Fokus zu Orange*/
     }
 
+    footer {
+        background-color: var(--text-color-dark);
+        color: var(--text-color-light);
+        font-family: ZenKaku_Bold;
+        min-height: 100px;
+        display: flex;
+        justify-content: center;
+    }
 
+    .footer-content {
+        max-width: var(--global-max-width);
+        display: flex;
+        align-content: center;
+        justify-content: space-between;
+    }
+
+    .theme-switch {
+        background-color: var(--secondary-color);
+        color: var(--text-color-light);
+        font-family: ZenKaku_Bold;
+        width: 100px;
+        max-height: 40px;
+        border-radius: 15px;
+        border: none;
+    }
 
 
 /* Kontaktformular Seite */
@@ -101,7 +299,7 @@ p {
 
 }
 
-absenden {
+.absenden {
     padding: 0.75rem 1.5rem;
     font-size: 1rem;
     border: none;
